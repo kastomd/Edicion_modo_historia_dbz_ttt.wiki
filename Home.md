@@ -50,3 +50,20 @@ Recuerda esto solo es para nodos **sys** o **local_f**, para el nodo save_load n
 # **Nodos Save_Load**
 
 Estos nodos se pueden interpretar como variables, el nodo te permite guardar un valor y hacer referencia a esa variable, para usarla como paremetro.
+
+**Ejemplo para guardar un valor en una variable**
+
+![image](https://github.com/user-attachments/assets/6e4c588c-1625-46ba-9526-82cc3c9080c9)
+
+🔴 El valor que deseamos guardar
+
+🟢 Este será la referencia para usar ese valor guardado, o lo mismo que decir el name de la variable
+
+**Como usar esa variable como parámetro para un nodo o función**
+
+En este caso no es necesario usar el nodo funcioEv, puedes conectarlo **directamente**
+
+![image](https://github.com/user-attachments/assets/e8dff7e8-4f0a-4408-a2a4-50977fd881fd)
+
+❌Si usas el funcionEv para con el nodo save_load puede darte un error al convertirlo a código bbq.json
+
