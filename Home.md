@@ -32,3 +32,21 @@ Usaremos como ejemplo el de suma, en el cual solamente pondremos los nodos input
 
 Para el resto de nodos aritméticos, lógicos, etc. es igual.
 
+
+# **Nodo FuncionEV**
+
+Este te permite usar otros nodos que no son compatible con su color.
+
+✔ En este caso nos referimos a la salida y entrada de los nodos, tiene que ser **_in(entrada) color azul_** con **_out(salida) azul_**.
+
+![image](https://github.com/user-attachments/assets/d29ac6b6-153f-4e71-8800-be1f404bf687)
+
+❌ si conectas así, **estará mal**, ya que se quiere usar el nodo como parámetro en otro nodo. ❌
+
+![image](https://github.com/user-attachments/assets/ffcc59ca-d3d3-42eb-853e-d9ca12a087d2)
+
+Recuerda esto solo es para nodos **sys** o **local_f**, para el nodo save_load no aplica usar funcionEv.
+
+# **Nodos Save_Load**
+
+Estos nodos se pueden interpretar como variables, el nodo te permite guardar un valor y hacer referencia a esa variable, para usarla como paremetro.
