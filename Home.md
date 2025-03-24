@@ -23,3 +23,12 @@ Cuando abres un archivo bbq.json se crea una carpeta con el mismo nombre del arc
 Al cerrar el programa y volver editar un archivo Graph, debes abrir el archivo bbq.json al que pertenece, osea hacer todo desde el primer paso, despues de eso ya podras abrir el archivo Graph, la razón de hacer esto es debido a que se necesita el archivo **"Edit_functions.json"**, si no se usa el archivo correcto tendrás errores, principalmente en los parámetros de las funciones locales.
 
 Cualquier duda puedes contactarme mediante discord, se paciente ya que puedo tardar mucho en responder.
+
+# **Usar nodos de operación aritmética**
+
+Usaremos como ejemplo el de suma, en el cual solamente pondremos los nodos input para cargar un valor 0x1 y 0x3; y pasamos el resultado del nodo como parámetro para usarlo en cualquier otro nodo.
+
+![image](https://github.com/user-attachments/assets/8268f2b6-0895-4254-94c8-70a142095916)
+
+Para el resto de nodos aritméticos, lógicos, etc. es igual.
+
