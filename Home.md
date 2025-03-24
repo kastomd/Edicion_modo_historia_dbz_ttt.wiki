@@ -1,6 +1,6 @@
 Welcome to the Edicion_modo_historia_dbz_ttt wiki!
 
-**Como abrir un archivo bbq.json**
+# **Como abrir un archivo bbq.json**
 
 Primer paso ir a file>open, cambiar tipos de archivos de Graph a json y por ultimo click en abrir
 
