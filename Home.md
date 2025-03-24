@@ -61,9 +61,9 @@ Estos nodos se pueden interpretar como variables, el nodo te permite guardar un 
 
 **Como usar esa variable como parámetro para un nodo o función**
 
-En este caso no es necesario usar el nodo funcioEv, puedes conectarlo **directamente**, el name Var tiene que ser la referencia a la donde tienes guardado el valor que deseas usar, en mi caso guarde el valor 0x1 en la referencia 0x0
+En este caso no es necesario usar el nodo funcioEv, puedes conectarlo **directamente**, el name Var tiene que ser la referencia a donde tienes guardado el valor que deseas usar, en mi caso guarde el valor 0x1 en la referencia 0x0
 
 ![image](https://github.com/user-attachments/assets/e8dff7e8-4f0a-4408-a2a4-50977fd881fd)
 
-❌Si usas el funcionEv para con el nodo save_load puede darte un error al convertirlo a código bbq.json
+❌Si usas el funcionEv con el nodo save_load puede darte un error al convertirlo a código bbq.json
 
