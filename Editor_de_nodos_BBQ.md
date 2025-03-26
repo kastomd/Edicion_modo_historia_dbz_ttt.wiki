@@ -32,6 +32,7 @@ Usaremos como ejemplo el de suma, en el cual solamente pondremos los nodos input
 
 Para el resto de nodos aritméticos, lógicos, etc. es igual.
 A continuación te presente cierta información de [Zero_devs](https://www.youtube.com/@Zero-Devs) sobre como se realizan esta operaciones internamente
+
 `$add  :[03]             ;a+b`
 
 `$sub  :[03]             ;b-a`
