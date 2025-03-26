@@ -47,6 +47,8 @@ Implementado un visualizador preview del orden de ejecucion de los nodos, antes 
 ## **Extensión jsong**
 Esta extensión es la que usa el programa para guardar los archivos **Graph** que contienen todo la información de los nodos.
 
+Son archivos con formato json solo con la "g" al final para diferenciar de los demas archivos
+
 # **Como abrir un archivo bbq.json**
 
 Primer paso ir a file>open, cambiar tipos de archivos de Graph a json y por ultimo click en abrir
