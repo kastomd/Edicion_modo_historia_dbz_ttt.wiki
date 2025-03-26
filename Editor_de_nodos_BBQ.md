@@ -1,5 +1,50 @@
 Welcome to the Edicion_modo_historia_dbz_ttt wiki!
 
+# **About nodos**
+Apartado de ayuda con informacion semidetallada de los nodos
+![image](https://github.com/user-attachments/assets/164cb843-9836-4681-8f1a-22ce9bed56c3)
+puedes usar palabras claves para encontrar el nodo que deseas usar (solo disponible para una cantidad de nodos)
+![image](https://github.com/user-attachments/assets/714ad85f-d58c-487a-ade5-207647c0f4ff)
+![image](https://github.com/user-attachments/assets/66c545b7-6d1f-4595-a4f6-f7333aa61ff3)
+
+
+## Palabras claves usables:
+
+- dialogopj-Dialoguepj
+- fade
+- delay-Demora
+- loadCombat-Cargarcombate
+- musica-Music
+- eliminardialogos-Deletedialogues
+- storyframe-Load-Cargar
+- deletestoryframe-Eliminarstoryframe
+- dialogonarrador-Dialoguenarrator
+- eliminardialogonarradorDeleteDialoguenarrator-Borrar
+- dialogonarrador-Dialoguenarrator
+- pjPersonajeCharacterCargar
+- eliminarpj-Deletepj
+- Moverpj-Movepj
+- pospj-Horizontal-pj-Posicionpj
+- pospj-Vertical-pj-Posicionpj
+- rotatepj-Rotarpj
+- rotarpj-Rotatepj
+- movepj-Moverpj
+- ocultar-Hide
+- pj-Characterlink-Userpj
+- changepj-Cambiarpj
+- anim
+- equipoTeam
+- animpj
+- anglerotate-AnguloRotar
+- burbuja
+- camera-Camara
+- guide-Guia
+- valor-Value
+
+Implementado un visualizador preview del orden de ejecucion de los nodos, antes de convertirse a bbq json
+![image](https://github.com/user-attachments/assets/407c4929-d371-406b-a1e1-65d05c70a6c3)
+
+
 # **Como abrir un archivo bbq.json**
 
 Primer paso ir a file>open, cambiar tipos de archivos de Graph a json y por ultimo click en abrir
