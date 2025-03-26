@@ -31,7 +31,14 @@ Usaremos como ejemplo el de suma, en el cual solamente pondremos los nodos input
 ![image](https://github.com/user-attachments/assets/8268f2b6-0895-4254-94c8-70a142095916)
 
 Para el resto de nodos aritméticos, lógicos, etc. es igual.
-
+A continuación te presente cierta información de [Zero_devs](https://www.youtube.com/@Zero-Devs) sobre como se realizan esta operaciones internamente
+`$add  :[03]             ;a+b`
+`$sub  :[03]             ;b-a`
+`$mul  :[03]             ;b*a`
+`$div  :[03]             ;b/a`
+`$mod  :[03]             ;b%a`
+`$add1 :[03]             ;a++`
+`$sub1 :[03]             ;a--`
 
 # **Nodo FuncionEV**
 
@@ -66,4 +73,34 @@ En este caso no es necesario usar el nodo funcioEv, puedes conectarlo **directam
 ![image](https://github.com/user-attachments/assets/e8dff7e8-4f0a-4408-a2a4-50977fd881fd)
 
 ❌Si usas el funcionEv con el nodo save_load puede darte un error al convertirlo a código bbq.json
+
+# **Label y jump**
+1. El nodo **label** es usado para instrucciones de salto
+2. El nodo **jump** realiza el salto o va hacia la label
+
+En este caso la instrucción jump hará que no se ejecute el nodo 45 y se ejecutara el nodo 81 con los demás nodos.
+
+![image](https://github.com/user-attachments/assets/4fc0565d-9444-4d53-8351-4585d8761b7c)
+
+# **If not - beqz**
+
+Este nodo o instrucción replica la condición `if a == 0` o lo mismo decir en python `if not a` o `if a == False`, la cual cuenta con dos parámetros
+1. **LabelRef:** se usa la referencia del label donde se desea hacer el salto, si se cumple la condición.
+2. **params 1:** este es el parámetro que se evaluara la condicional si es igual a 0.
+
+Combinando esto con el nodo **label** podemos crear bucles de la siguiente manera:
+
+![image](https://github.com/user-attachments/assets/38d51e85-e317-49ed-b313-8d2c80681419)
+
+[Archivo_graph_bucle_BBQ](https://www.mediafire.com/file/ojir6n9kh65eea4/bucle.jsong/file)
+
+Te explico lo que esta pasando aquí:
+1. Primero se crea una variable var_0 con el valor de 5
+2. Luego se crea la label con ref 15
+3. Después ponemos un nodo 7A el cual cambiara la posición del pj, con el valor de var_0 multiplicado por 0x3
+4. Seguido guardamos el resultado de la resta de la var_0 en otra variable nombrada var_1
+5. Actualizamos a var_0 con el valor de var_1
+6. Usamos el nodo if para comprobar si var_0 es igual a 0x0 y si se cumple esta condición salta a la label 16
+7. Si no se cumple la condición del if ejecuta la instrucción jump, la cual va hacia label 15
+8. Por ultimo se crea la label 16 y seguido esta el nodo 45, el cual cambiara la música si var_0 es igual 0x0
 
