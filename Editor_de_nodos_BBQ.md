@@ -47,6 +47,8 @@ A continuación te presente cierta información de [Zero_devs](https://www.youtu
 
 `$sub1 :[03]             ;a--`
 
+Mas info [aqui](https://mega.nz/folder/CBo2DbjC#buQ42EHFXBVg5qMRiRaezg/file/HZJEnZwL)
+
 # **Nodo FuncionEV**
 
 Este te permite usar otros nodos que no son compatible con su color.
