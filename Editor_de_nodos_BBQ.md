@@ -44,6 +44,8 @@ puedes usar palabras claves para encontrar el nodo que deseas usar (solo disponi
 Implementado un visualizador preview del orden de ejecucion de los nodos, antes de convertirse a bbq json
 ![image](https://github.com/user-attachments/assets/407c4929-d371-406b-a1e1-65d05c70a6c3)
 
+## **Extensión jsong**
+Esta extensión es la que usa el programa para guardar los archivos **Graph** que contienen todo la información de los nodos.
 
 # **Como abrir un archivo bbq.json**
 
