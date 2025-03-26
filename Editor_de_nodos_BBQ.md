@@ -33,11 +33,17 @@ Usaremos como ejemplo el de suma, en el cual solamente pondremos los nodos input
 Para el resto de nodos aritméticos, lógicos, etc. es igual.
 A continuación te presente cierta información de [Zero_devs](https://www.youtube.com/@Zero-Devs) sobre como se realizan esta operaciones internamente
 `$add  :[03]             ;a+b`
+
 `$sub  :[03]             ;b-a`
+
 `$mul  :[03]             ;b*a`
+
 `$div  :[03]             ;b/a`
+
 `$mod  :[03]             ;b%a`
+
 `$add1 :[03]             ;a++`
+
 `$sub1 :[03]             ;a--`
 
 # **Nodo FuncionEV**
