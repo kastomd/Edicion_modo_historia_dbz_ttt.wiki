@@ -162,3 +162,47 @@ Te explico lo que esta pasando aquí:
 7. Si no se cumple la condición del if ejecuta la instrucción jump, la cual va hacia label 15
 8. Por ultimo se crea la label 16 y seguido esta el nodo 45, el cual cambiara la música si var_0 es igual 0x0
 
+El bucle continúa ejecutándose hasta que `var_0` llegue a 0. Dado que `var_0` decrece en 1 en cada iteración, el bucle se ejecutará 5 veces (una vez por cada valor de `var_0`, desde 5 hasta 1), por lo cual la posición del pj cambiara 5 veces.
+
+# **Operadores lógicos y Operaciones Bit a Bit (Bitwise)**
+Los operadores bit a bit se usan principalmente para trabajar con datos binarios (bits), mientras que los lógicos se usan para evaluar condiciones entre valores booleanos.
+
+Puedes usar varios nodos lógicos por ejemplo:
+
+1. **$eq**: Evalúa si `a` es igual a `b` (`a == b`).
+2. **$neq**: Evalúa si `a` es diferente de `b` (`a != b`).
+3. **$eqz**: Evalúa si `a` es igual a 0 (`a == 0`).
+4. **$nzand**: Evalúa si tanto `a` como `b` son diferentes de 0 (`a != 0 && b != 0`).
+5. **$nzor**: Evalúa si alguno de los valores, `a` o `b`, es diferente de 0 (`a != 0 || b != 0`).
+
+---
+
+### Operadores Renombrados para Comparación
+Los siguientes opcodes son similares en funcionamiento pero están diseñados para casos específicos con enteros:
+- **$alt**: Evalúa si el valor entero de `a` es menor que `b` (`int(a) < b`).
+- **$age**: Evalúa si el valor entero de `a` es mayor o igual que `b` (`int(a) >= b`).
+- **$blt**: Evalúa si `b` es menor que el valor entero de `a` (`b < int(a)`).
+- **$bge**: Evalúa si `b` es mayor o igual que el valor entero de `a` (`b >= int(a)`).
+
+---
+
+### Operadores bit a bit
+1. **$neg** (`~a`):  
+   Realiza la operación **NOT bit a bit**, que invierte todos los bits de `a`. En binario, transforma los ceros en unos y viceversa.
+
+2. **$and** (`a & b`):  
+   Realiza la operación **AND bit a bit** entre los valores `a` y `b`. Devuelve un 1 solo cuando ambos bits correspondientes son 1.
+
+3. **$or** (`a | b`):  
+   Realiza la operación **OR bit a bit** entre `a` y `b`. Devuelve un 1 cuando al menos uno de los bits correspondientes es 1.
+
+4. **$xor** (`a ^ b`):  
+   Realiza la operación **XOR bit a bit** entre `a` y `b`. Devuelve un 1 solo cuando los bits correspondientes son diferentes.
+
+5. **$sl** (`b << (a & 0x1f)`):  
+   Desplaza los bits de `b` hacia la izquierda. El desplazamiento se determina por el valor de `a & 0x1f` (los 5 bits menos significativos de `a`). Esto es útil para operaciones rápidas como multiplicaciones por potencias de 2.
+
+6. **$sr** (`b >> (a & 0x1f)`):  
+   Desplaza los bits de `b` hacia la derecha. Al igual que `$sl`, el desplazamiento se determina por el valor de `a & 0x1f`. Es útil para dividir por potencias de 2.
+
+Mas info [aqui](https://mega.nz/folder/CBo2DbjC#buQ42EHFXBVg5qMRiRaezg/file/HZJEnZwL)
