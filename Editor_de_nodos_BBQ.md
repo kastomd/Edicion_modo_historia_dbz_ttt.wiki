@@ -205,4 +205,13 @@ Los siguientes opcodes son similares en funcionamiento pero están diseñados pa
 6. **$sr** (`b >> (a & 0x1f)`):  
    Desplaza los bits de `b` hacia la derecha. Al igual que `$sl`, el desplazamiento se determina por el valor de `a & 0x1f`. Es útil para dividir por potencias de 2.
 
+Todos estos nodos o opcodes te retornaran un valor, los nodos lógicos retornaran 0 o 1, o lo mismo que verdadero o falso, los bit a bit tambien retornan valores y son usados para casos específicos.
+
 Mas info [aqui](https://mega.nz/folder/CBo2DbjC#buQ42EHFXBVg5qMRiRaezg/file/HZJEnZwL)
+
+# **Nodos BBQ sys y BBQ local**
+
+Los nodos BBQ sys son funciones integradas dentro del código del juego, cada una con diferentes acciones a realizar.
+
+Los nodos BBQ local son funciones creadas dentro del archivo BBQ y solo se pueden usar dentro de ese mismo archivo, contienen diferentes acciones creadas con los opcodes. Algunas funciones locales como la `función local 11` o `12` mantienen el mismo código en todos los archivos BBQ, pero no quiere decir que deben tener el mismo código, se hace así para ahorrar escribir código repetitivo y disminuir el peso del archivo o la cantidad de instrucciones.
+
