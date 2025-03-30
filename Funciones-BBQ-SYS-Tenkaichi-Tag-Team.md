@@ -9,3 +9,16 @@ Para la música en batalla, está se encuentra en el archivo **GCSF**, este arch
 Esta función carga un personaje en el mini mapa, tomando los valores del tercer archivo BBQ del capitulo, el cual contiene las ID de los personajes.
 
 Contiene 5 parámetros:
+1. Este parámetro es desconocido, casualmente siempre es 0x0.
+2. Este parámetro es desconocido, casualmente siempre es 0x0.
+3. Este parámetro indica cual slot debe escoger el juego para cargarlo, es como una key.
+4. Hace referencia hacia los CC_00 o CC_01, siendo 0 el CC_01 y 1 el CC_00.
+5. Este valor es el que se utilizara para diferenciar entre los diferentes personajes en el mini mapa, un ejemplo es cuando quieres cambiarle la posición, con este valor indicas a que pj quieres hacerle eso.
+
+# **Función 7A - Cambiar posición a un pj**
+
+Esta función cambia la posición del pj en el mini mapa, cabe decir que no ejecuta animación al cambiar de posición,
+Tiene 3 parámetros
+1. Este será la posición vertical.
+2. Este la posición en horizontal.
+3. Aquí va el valor que enlazaste al cargar el pj, ósea el del parámetro 5 en la `función 78`.
