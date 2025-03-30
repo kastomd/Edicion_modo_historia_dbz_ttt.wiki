@@ -29,7 +29,7 @@ Tiene 3 parámetros
 2. Este la posición en horizontal.
 3. Aquí va el valor que enlazaste al cargar el pj, ósea el del parámetro 5 en la `función 78`.
 
-Aclaro que si intentas usar un **character link** que no existe en el mini mapa, dara un crasheo en el juego.
+Aclaro que si intentas usar un **character link** que no existe en el mini mapa, dará un crasheo en el juego.
 
 # **Función 24 - delay**
 
@@ -37,7 +37,7 @@ Esta función ejecuta un temporizador o un delay, básicamente no ejecutara las 
 
 Función D8 - posición cámara
 
-Esta función le asigna una posición `**fija**` a la cámara
+Esta función le asigna una posición `fija` a la cámara
 
 Tiene 3 parámetros
 1. Desconocido.
@@ -45,7 +45,7 @@ Tiene 3 parámetros
 1. Posición horizontal.
 
 # **Función D9 - cámara con desplazamiento**
-Cambia la posición de la cámara desde un punto `a` hasta un punto `b`, genera una animación de `**desplazamiento**` hasta el `punto b`.
+Cambia la posición de la cámara desde un punto `a` hasta un punto `b`, genera una animación de `desplazamiento` hasta el `punto b`.
 
 Tiene 5 parámetros:
 1. Este es el tiempo que se demora en desplazar del `punto a` al `punto b`
