@@ -35,7 +35,7 @@ Aclaro que si intentas usar un **character link** que no existe en el mini mapa,
 
 Esta función ejecuta un temporizador o un delay, básicamente no ejecutara las siguientes instrucciones después de cierto tiempo.
 
-Función D8 - posición cámara
+# **Función D8 - posición cámara**
 
 Esta función le asigna una posición `fija` a la cámara
 
