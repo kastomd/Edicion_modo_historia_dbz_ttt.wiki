@@ -111,7 +111,7 @@ traslada al pj hacia una dirección especifica sin efecto solo con animacion de 
 2. horizontal
 3. character link
 
-# **Funcion 7E - rotar pj sin animcion**
+# **Funcion 7E - rotar pj sin animacion**
 Rota al pj sin animacion
 
 1. valor de rotación
