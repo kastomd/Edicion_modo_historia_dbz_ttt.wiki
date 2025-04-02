@@ -17,7 +17,7 @@ Contiene 5 parámetros:
 
 # **Función 79 - eliminar pj del mini mapa**
 
-Esta función borra por completo al pj del mini mapa, en su parámetro va el valor que introdujiste en el parámetro 5 de la `función 78`, nombrado como character link.
+Esta función borra por completo al pj del mini mapa, en su parámetro va el valor que introdujiste en el parámetro 5 de la `función 78`, nombrado como **character link**.
 
 Aclaro que si intentas usar un **character link** que no existe en el mini mapa, dara un crasheo en el juego.
 
@@ -53,3 +53,54 @@ Tiene 5 parámetros:
 3. `Punto b` posición horizontal
 4. `Punto a` posición vertical
 5. `Punto a` posición horizontal
+
+# **Función 59 - cagar story frames**
+Carga los story frames o imágenes grandes, en su parámetro se ingresa un valor, el cual comienza del 0x0.
+
+Internamente se realiza una suma a ese valor ingresado al parámetro, 0x0 indicara que es el archivo `0x350E`.
+
+# **Función 5A - Borrar story frames**
+Esta función borra el story frame en pantalla.
+
+# **Función AC - animaciones sin efecto**
+Carga animaciones al pj sin efectos.
+
+# **Función D0 - Cargar animaciones o efecto linea anime**
+Carga animaciones a los personajes, tambien se usa para el efecto linea anime.
+
+Tiene dos parametros
+1. Este parametro indica la animacion comenzando desde el 0x0, el efecto linea anime se activa con el valor `0x3` y `0x4`.
+2. Aquí va el character link del pj al que se le aplicara la animacion o el efecto.
+
+# **Función 9D - retornar character link user**
+Esta funcion devuelve el character link del usuario osea el pj que esta controlando en ese momento
+
+# **Función 7D y 7C - retornar posicion del pj**
+Estas funcion devulven la posicion del pj, `7D` devuelve la vertival y `7C` devuelve la horizontal.
+
+En su parametro va el character link del pj que se quiera obtener las posiciones.
+
+# **Función DB - Guide Marker**
+Esta funcion pone una guia en el minimapa, usada para indicar donde tiene que ir el usuario.
+
+En el primer parametro va la posicion en vertical y en el otro la horizontal.
+
+# **Función 82 - ocultar pj**
+Hace invisible al pj en el mini mapa, tambien lo puede hacer visible.
+
+# **Función 9E - Cambiar pj del user**
+Cambia el pj controlado por el usuario, se pasa el character del pj que se desea controlar.
+
+# **Función BB - asignar un compañero de combate**
+Esta funcion asigna un compañero de combate, debe estar cargado en escena los dos pj,
+
+1. El primer parametro indica el compañero, tambien puedes poner `0xFFFFFFFF` para eliminar el compañero.
+2. Este indica al pj que se le aplicara el compañero.
+
+
+# **Función D2 - Burbuja expresiva**
+
+1. tiempo de aparición
+2. valor del contenido de la burbuja
+3. character link 
+
