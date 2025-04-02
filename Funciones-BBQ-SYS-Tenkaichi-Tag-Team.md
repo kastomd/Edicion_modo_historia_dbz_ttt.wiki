@@ -104,3 +104,39 @@ Esta funcion asigna un compañero de combate, debe estar cargado en escena los d
 2. valor del contenido de la burbuja
 3. character link 
 
+# **Función 81 - trasladar pj**
+traslada al pj hacia una dirección especifica sin efecto solo con animacion de vuelo.
+
+1. vertical
+2. horizontal
+3. character link
+
+# **Funcion 7E - rotar pj sin animcion**
+Rota al pj sin animacion
+
+1. valor de rotación
+2. character link
+
+# **Función 80 - rotar pj con animacion**
+Rota al pj con animacion de giro, el primer parametro indica el angulo.
+
+![image](https://github.com/user-attachments/assets/281c1ec6-e91b-4cb7-9197-123ae6c12295)
+
+
+# **Función 80 - rotar pj con animacion hacia otro pj**
+Rota al pj con animacion hacia otro pj
+
+![image](https://github.com/user-attachments/assets/5a9b71f7-1fc5-4ca1-acac-41908c0f36bb)
+
+# **Función CF - mover pj hacia otra posicion con efectos**
+mover pj con anim y efecto de vuelo
+
+![image](https://github.com/user-attachments/assets/ea7c629c-3bae-4293-ba1c-9bdaecd90c75)
+
+mover pj con efecto de teletransportacion
+
+![image](https://github.com/user-attachments/assets/edd9e948-d12b-4480-b423-94a5be484a83)
+
+# **Función 56 - fondo titulo del capitulo**
+En su parámetro va la imagen del archivo del fondo del titulo del capitulo.
+
