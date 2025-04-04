@@ -140,3 +140,31 @@ mover pj con efecto de teletransportacion
 # **Función 56 - fondo titulo del capitulo**
 En su parámetro va la imagen del archivo del fondo del titulo del capitulo.
 
+# **Función E9 - asignar archivo GSCF**
+asigna el archivo GSCF a la batalla, el cual controla la mayoría de las cosas en combate
+
+Parámetros:
+1. siempre es 1 cuando tiene GSCF
+2. archivo gcsf
+3. character link pj enemigo
+4. character link pj user
+
+# **Funcion BC - comparador de ids**
+funcion encarga de comparar las ids de los chibis con los characters links, los characters links contienen id de chibis tambien, asi que se estaria compara id con id internamente.
+
+El juego puede detectar si nuestro pj tiene compañero, por lo que solo se le pasa el character link, lo mismo para el enemigo.
+las ids de chibis pasadas son las que deseamos que esten en los charaters links, toda esta funcion devolvera 1, indicando que las ids estan en los character links, de lo contrario retorna 0, deciendonos que todas las id o alguna id no esta en los character links.
+
+Está función trabaja en conjunto con la función `E9`, como se describió anteriormente la función BC compara las ids, para asegurarse que son las q se necesitan para cierto archivo **GCSF** y pasárselo a la función `E9`
+
+Parámetros:
+1. id acompañante del enemigo
+2. id pj enemigo
+3. id acompañante del user
+4. id pj user
+5. character link pj enemigo
+6. character link pj user
+
+# **Función ED - cambiar mini mapa**
+Cambia el mini mapa, en su parámetro va el archivo del mini mapa que desea cargar
+
