@@ -168,3 +168,26 @@ Parámetros:
 # **Función ED - cambiar mini mapa**
 Cambia el mini mapa, en su parámetro va el archivo del mini mapa que desea cargar
 
+# **Funcion EB - activar efectos**
+Esta funcion activa diferentes efectos
+
+Si se usa 0x0 en el parametro de efecto
+
+![image](https://github.com/user-attachments/assets/e9b70a9c-bcc3-44d5-826c-848917bd77f1)
+
+Si se usa 0x1 en el parametro de efecto
+
+![image](https://github.com/user-attachments/assets/cf0beaae-93a7-4617-a95f-8b9705911569)
+
+Si se usa 0x2 en el parametro de efecto
+
+![image](https://github.com/user-attachments/assets/4fde9733-6d7a-48d3-9a5e-48e87729a0cb)
+
+Si se usa 0x3 en el parametro de efecto
+
+![image](https://github.com/user-attachments/assets/eff854f0-d6bf-4688-986a-b4a85d540549)
+
+Si se usa 0x4 en el parametro de efecto
+
+![image](https://github.com/user-attachments/assets/c36a0e9b-ede6-45b9-98f8-e5e4d0b8b3ac)
+
