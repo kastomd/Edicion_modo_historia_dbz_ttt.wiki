@@ -201,3 +201,14 @@ Parámetros:
 1. on/off
 2. dialogo superior o inferior
 
+# **Función 50 - eliminar diálogos en pantalla**
+Elimina los diálogos en pantalla, en su parámetro india con `0x0` o `0x1` el dialogo a eliminar
+
+# **Función 3A - poner en blanco la pantalla**
+Se puede usar tanto para poner en blanco la pantalla o en negro
+
+Parámetros:
+1. desconocido
+2. on/off
+3. efecto blanco 0x1
+
