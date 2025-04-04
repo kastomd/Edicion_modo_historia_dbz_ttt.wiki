@@ -191,3 +191,13 @@ Si se usa 0x4 en el parametro de efecto
 
 ![image](https://github.com/user-attachments/assets/c36a0e9b-ede6-45b9-98f8-e5e4d0b8b3ac)
 
+# **Función DA - temblor cámara**
+Activa el efecto temblor a la cámara
+
+# **Función 76 - temblor dialogo**
+Activa el efecto temblor al dialogo
+
+Parámetros:
+1. on/off
+2. dialogo superior o inferior
+
