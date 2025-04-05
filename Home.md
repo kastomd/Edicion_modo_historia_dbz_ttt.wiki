@@ -1,1 +1,3 @@
-Welcome to the Edicion_modo_historia_dbz_ttt wiki!
+Welcome to the wiki!
+
+You will find some identified functions of the game and an explanation about certain aspects of the program.
